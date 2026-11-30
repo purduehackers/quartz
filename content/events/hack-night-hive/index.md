@@ -20,6 +20,6 @@ Hack Night has a slightly strict schedule, with members working on projects and 
 <page url="https://app.notion.com/p/41b181f3b6ed8099a207cdc2712d2e23">Sessions</page>
 <page url="https://app.notion.com/p/41b181f3b6ed804b8a78ffab6c799709">Checkpoints</page>
 <page url="https://app.notion.com/p/41b181f3b6ed802ebbeef53e151801a9">Countdown</page>
-<page url="https://app.notion.com/p/41b181f3b6ed8049bf09c5259b24d3d3">Hack Cart (?)</page>
 <page url="https://app.notion.com/p/41b181f3b6ed8035a129fb07da336a6e">Circles (tentative)</page>
 <page url="https://app.notion.com/p/41b181f3b6ed8080beeac3c29d9eda76">MC (Master of Ceremonies)</page>
+<page url="https://app.notion.com/p/428181f3b6ed80b2928dfb91f15bd495">AV (Audio Visual)</page>

@@ -5,6 +5,7 @@ title: "Projects"
 <page url="https://app.notion.com/p/282181f3b6ed8034809fe8c44c127dc4">Attendance Camera</page>
 <page url="https://app.notion.com/p/282181f3b6ed808c9ec1fed5d8e02233">Beacons</page>
 <page url="https://app.notion.com/p/282181f3b6ed80169942f3f345d337d2">Door Opener</page>
+<empty-block/>
 <page url="https://app.notion.com/p/282181f3b6ed8083aae0dbcb84260d97">Doorbell</page>
 <page url="https://app.notion.com/p/282181f3b6ed8075957adaa3a2361923">FinanceBRO</page>
 <page url="https://app.notion.com/p/282181f3b6ed80a2973bd4bc445fb303">Hack Night Dashboard</page>
