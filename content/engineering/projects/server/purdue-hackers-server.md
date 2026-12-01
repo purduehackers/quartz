@@ -65,7 +65,7 @@ Host phack.sh
 ## Resource limits {toggle="true"}
 	Your user account has resource limits, in order to try to avoid one user starving others of resources.
 	### Storage
-	You have a storage quota of **5 GiB** in your home directory. You can exceed this limit and use up to **10 GiB** for **1 week**.
+	You have a storage quota of 10** GiB** in your home directory. You can exceed this limit and use up to 2**0 GiB** for **1 week**.
 	If you need more storage, e.g. for a specific project, we can create a project directory for you. Just let us know how much you need and for how long.
 	You can check your available space by running `sudo checkquota`.
 	### Memory
