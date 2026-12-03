@@ -3,6 +3,6 @@ title: "Announcements"
 ---
 
 draft
-## heading
+## heading 
 draft
 <empty-block/>
