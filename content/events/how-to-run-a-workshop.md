@@ -22,7 +22,7 @@ These are our recommendations based on our extensive history with this format an
 - People bringing their project to Hack Night
 - Lots of different, creative projects coming out of the same workshop
 # How we’ll help you
-- Send us your idea (ideally \~3 weeks out) and we'll brainstorm with you to refine it
+- Send us your idea (ideally at least \~3 weeks out) and we'll brainstorm with you to refine it
 - We’ll handle room logistics and marketing
 - Check in with us along the way (outline, slides, rough ideas) and we'll give you feedback
 - We'll do a small practice run together a couple days before so that you walk in confident!
