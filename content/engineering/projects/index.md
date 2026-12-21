@@ -5,7 +5,8 @@ title: "Projects"
 <page url="https://app.notion.com/p/282181f3b6ed8034809fe8c44c127dc4">Attendance Camera</page>
 <page url="https://app.notion.com/p/282181f3b6ed808c9ec1fed5d8e02233">Beacons</page>
 <page url="https://app.notion.com/p/282181f3b6ed80169942f3f345d337d2">Door Opener</page>
-<page url="https://app.notion.com/p/43c181f3b6ed800c85ddf010ed31e5f3">Economy System</page>
+<page url="https://app.notion.com/p/43c181f3b6ed800c85ddf010ed31e5f3">Economy System (Rayshi (Raycoins))</page>
+<page url="https://app.notion.com/p/43d181f3b6ed8122bb98e185821d5ba4">PROXmobil3 Event Check-In & NFC Passports — High-Level Overview</page>
 <empty-block/>
 <page url="https://app.notion.com/p/282181f3b6ed8083aae0dbcb84260d97">Doorbell</page>
 <page url="https://app.notion.com/p/282181f3b6ed8075957adaa3a2361923">FinanceBRO</page>
